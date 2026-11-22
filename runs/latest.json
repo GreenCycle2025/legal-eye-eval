@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-11-15",
-  "generated_at": "2026-11-15T10:42:46.715876+00:00",
-  "run_file": "runs/run_2026_11_15.json",
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T11:04:14.350356+00:00",
+  "run_file": "runs/run_2026_11_22.json",
   "total": 50,
   "pass": 43,
   "weak": 7,
