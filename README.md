@@ -115,10 +115,7 @@ By topic (keyword buckets of `eval_rescore.domain_breakdown`):
 
 ### Where it is weak, and what the 50 questions do not show
 
-- **Corpus scope.** The corpus is the Supreme Court of Israel only, a 2022
-  snapshot (751,194 documents, most of them interim decisions). Labour-court
-  rulings are not in it, which is why the labour questions stay WEAK, and
-  nothing after 2022 is.
+- **Corpus scope and freshness (verified 2026-12-17).** The live full-text index reports 816,052 documents, with a latest document date of 2026-12-01. This is an index-document count, not a count of unique judgments or cases; the original corpus also includes technical records. The index has expanded beyond the 2022 snapshot and includes decisions from additional courts. The court-feed acquisition process is scheduled nightly; acquisition, review and publication of a new index are distinct steps. Check the live [`/health`](https://legal-eye-api.1bigfam.com/health) response (`corpus_fts.documents`, `corpus_fts.latest_date`) for the current served index. Coverage is not a guarantee of completeness or of current law for any particular question.
 - **Tuned on these questions.** The answer engine was developed against
   these 50 questions, so their score is optimistic. On a frozen test set
   written after the method was final and never used for tuning (40
@@ -181,13 +178,7 @@ comes from the frozen primary-law source, the statute section in
 `expect_source_doc_id`. A plausible answer from the wrong source is a FAIL.
 Details: `benchmarks/README_v3.md`.
 
-Its sources are statute sections (`heb_law/...`). The production corpus
-does not serve them yet: they come with the statutes extension of
-legal-eye's authoritative-statutes work. Until that is live, v3 measures
-something production cannot do, so it is not part of the gate yet. Once it
-is live, v3 is run once against production and becomes a second gate,
-X% PASS, set by the owner. X will be no lower than that first measurement,
-and the target is 60%.
+Its expected sources are statute sections (`heb_law/...`). As of 2026-12-17, the live health endpoint reports the Knesset data source ready and a configured statute reader; this does not establish coverage of the frozen v3 source IDs or a v3 score. V3 remains outside the production gate until a complete run against the required sources has been verified. The planned second gate is X% PASS, set by the owner, no lower than that first measurement, with a target of 60%.
 
 ```bash
 python3 benchmark_v3.py --check benchmarks/benchmark_v3_independent_100.json
