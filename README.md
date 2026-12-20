@@ -1,7 +1,7 @@
 # Legal Eye — Public Eval Harness
 
 <!-- generated:badges -->
-[![Last run](https://img.shields.io/badge/last_run-2026--12--13-bf9b30)](runs/latest.json)
+[![Last run](https://img.shields.io/badge/last_run-2026--12--20-bf9b30)](runs/latest.json)
 [![PASS rate](https://img.shields.io/badge/PASS-88%25_(44%2F50)-22c55e)](runs/latest.json)
 [![Strict PASS rate](https://img.shields.io/badge/strict_PASS-88%25_(44%2F50)-22c55e)](#strict-authority-verdict)
 [![FAIL count](https://img.shields.io/badge/FAIL-0-22c55e)](runs/latest.json)
@@ -89,7 +89,7 @@ These numbers are generated from the run files by `render_readme.py`; the
 weekly workflow rewrites them, and a test fails when they are out of date.
 
 <!-- generated:latest -->
-**Latest run: 2026-12-13** ([raw rows](runs/run_2026_12_13.json), [summary](runs/latest.json))
+**Latest run: 2026-12-20** ([raw rows](runs/run_2026_12_20.json), [summary](runs/latest.json))
 
 | Questions | PASS | WEAK | FAIL | No answer (error) | Out-of-scope refused |
 |---|---|---|---|---|---|
@@ -315,6 +315,7 @@ they are stored.
 | [2026-11-29](runs/run_2026_11_29.json) | 50 | 43 (86%) | 7 | 0 | 0 |
 | [2026-12-06](runs/run_2026_12_06.json) | 50 | 44 (88%) | 6 | 0 | 0 |
 | [2026-12-13](runs/run_2026_12_13.json) | 50 | 44 (88%) | 6 | 0 | 0 |
+| [2026-12-20](runs/run_2026_12_20.json) | 50 | 44 (88%) | 6 | 0 | 0 |
 <!-- /generated:history -->
 
 ---|---|---|---|---|---|---|---|
