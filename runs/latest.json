@@ -1,21 +1,19 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T09:16:56.410677+00:00",
-  "run_file": "runs/run_2026_12_20.json",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:04:56.339142+00:00",
+  "run_file": "runs/run_2026_12_27.json",
   "total": 50,
-  "pass": 44,
-  "weak": 6,
+  "pass": 50,
+  "weak": 0,
   "fail": 0,
-  "pass_rate": 0.88,
-  "weak_rate": 0.12,
+  "pass_rate": 1.0,
+  "weak_rate": 0.0,
   "oos_total": 5,
   "oos_rejected": 5,
   "oos_rejection_rate": 1.0,
   "attribution": {
-    "CITATION_MISS": 1,
-    "PASS": 44,
-    "PROMOTION_THRESHOLD": 5
+    "PASS": 50
   },
   "by_domain": {
     "out-of-scope": {
@@ -25,15 +23,15 @@
       "ERR": 0
     },
     "אחר": {
-      "PASS": 11,
+      "PASS": 12,
       "FAIL": 0,
-      "WEAK": 1,
+      "WEAK": 0,
       "ERR": 0
     },
     "בריאות": {
-      "PASS": 5,
+      "PASS": 6,
       "FAIL": 0,
-      "WEAK": 1,
+      "WEAK": 0,
       "ERR": 0
     },
     "חוזים": {
@@ -43,21 +41,21 @@
       "ERR": 0
     },
     "נזיקין": {
-      "PASS": 6,
+      "PASS": 8,
       "FAIL": 0,
-      "WEAK": 2,
+      "WEAK": 0,
       "ERR": 0
     },
     "עבודה": {
-      "PASS": 7,
+      "PASS": 9,
       "FAIL": 0,
-      "WEAK": 2,
+      "WEAK": 0,
       "ERR": 0
     }
   },
   "methodology": "canonical-50-live-production",
-  "strict_pass": 44,
-  "strict_weak": 6,
+  "strict_pass": 50,
+  "strict_weak": 0,
   "strict_fail": 0,
-  "strict_pass_rate": 0.88
+  "strict_pass_rate": 1.0
 }
